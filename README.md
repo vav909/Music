@@ -1,4 +1,4 @@
-# Solo Looper
+# Loops
 
 App mobile (PWA, pensée pour Android) pour repérer, isoler et boucler des solos et les travailler avec son instrument.
 
